@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.button {
+    height: 36px;
+    padding: 2px 12px;
+    margin: 13px 26px;
+    background-color: rgb(248, 169, 119);
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.div {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 16px;
+    width: 500px;
+    height: auto;
+    padding: 32px;
+    margin: 0 auto;
+    background-color: rgb(248, 169, 119);
+    color: white;
+    font-size: 16px;
+    font-weight: 400;
+    border-radius: 8px;
+}
+
+.placeholder {
+    width: 100%;
+    margin: 4px 0;
+    padding: 8px;
+
+    border: none;
+    outline: none;
+    border-radius: 8px;
+
+    text-align: left;
+    font-size: 16px;
+}
+
+.radio-flex {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.radio-flex label {
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+
+    width: fit-content;
+    cursor: pointer;
+}
+
+.radio-flex input[type="radio"] {
+    margin: 0;
+    cursor: pointer;
+    accent-color: white;
+}
+
+.dob_div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.dob_div input[type="date"] {
+    width: 100%;
+    padding: 8px;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .div {
+        width: 90%;
+        padding: 20px;
+    }
+}
