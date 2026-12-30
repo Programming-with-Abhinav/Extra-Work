@@ -1,14 +1,17 @@
-function downloadfile(fileName, callback) {
-    console.log(`Starting download :${fileName}...`)
-
-    setTimeout(() => {
-        console.log("Download finished")
-        callback(fileName);
-    }, 2000);
+const arr = [12, 45, 7, 89, 23, 56];
+let biggest = arr[0]
+function maxNumber() {
+   for(let i = 0; i <arr.length ; i++){
+    if(arr[i] > biggest){
+        biggest = arr[i]
+    }
+   }
 }
 
-function openfile(file) {
-    console.log(`Opening ${file} now.`)
+async function checkResult() {
+    try {
+        const reesult = await 
+    }
 }
 
-downloadfile("notes.pdf",openfile)
+maxNumber()
